@@ -4,7 +4,7 @@ A real-time finger gesture tracking system that uses computer vision and machine
 
 > **⚠️ Caution**: This project is designed for educational and hobbyist purposes. Ensure proper safety measures when working with electronics.
 
-![Demo](assets/demo.gif)
+![Demo](assets/demo2.gif)
 
 ## Overview
 
